@@ -1,0 +1,48 @@
+name: "ccbc_edw_finance"
+version: "1.0.0"
+config-version: 2
+
+profile: "ccbc_edw_finance"
+
+model-paths: ["models/sqlserver"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+analysis-paths: ["analyses"]
+
+target-path: "target"
+log-path: "logs"
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+  - "logs"
+
+require-dbt-version: [">=1.9.0", "<2.0.0"]
+
+models:
+  ccbc_edw_finance:
+
+    staging:
+      +materialized: view
+      +schema: staging
+
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  ccbc_edw_finance:
+    +schema: seeds
+    +quote_columns: false
+
+snapshots:
+
+flags:
+  dbt_sqlserver_use_default_schema_concat: true
+  dbt_sqlserver_use_native_string_types: true

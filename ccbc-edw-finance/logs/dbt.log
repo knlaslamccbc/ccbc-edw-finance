@@ -1,0 +1,431 @@
+[0m10:57:25.726798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F487F250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F487F890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F487FE50>]}
+
+
+============================== 10:57:25.731856 | 4111006f-11f1-4177-9730-d4ef93bef76f ==============================
+[0m10:57:25.731856 [info ] [MainThread]: Running with dbt=1.11.11
+[0m10:57:25.733875 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'invocation_command': 'dbt init ccbc_edw_finance', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:57:25.756079 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\atailormohammed\.dbt
+[0m10:57:25.760079 [debug] [MainThread]: Starter project path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\include\starter_project
+[0m10:57:25.851265 [info ] [MainThread]: 
+Your new dbt project "ccbc_edw_finance" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:57:25.852261 [info ] [MainThread]: Setting up your profile.
+[0m11:03:52.997600 [info ] [MainThread]: Profile ccbc_edw_finance written to C:\Users\atailormohammed\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:03:52.999625 [debug] [MainThread]: Command `dbt init` succeeded at 11:03:52.999625 after 387.47 seconds
+[0m11:03:53.000624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F3808E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236F4890790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000236EF57C410>]}
+[0m11:03:53.001623 [debug] [MainThread]: Flushing usage events
+[0m11:03:53.351770 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:11:05.473531 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A143B52050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A14738DE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A14840F390>]}
+
+
+============================== 11:11:05.478570 | fe7e5365-e98e-4431-9062-33814ebc99e7 ==============================
+[0m11:11:05.478570 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:11:05.478570 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:11:05.506779 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:11:05.507777 [info ] [MainThread]: python version: 3.11.9
+[0m11:11:05.508786 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:11:05.509789 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:11:05.639717 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:11:05.640708 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:11:05.641718 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:11:05.668590 [info ] [MainThread]: Configuration:
+[0m11:11:05.682271 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m11:11:05.683277 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:11:05.698297 [info ] [MainThread]: Required dependencies:
+[0m11:11:05.699296 [debug] [MainThread]: Executing "git --help"
+[0m11:11:05.831726 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:11:05.832708 [debug] [MainThread]: STDERR: "b''"
+[0m11:11:05.834221 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:11:05.835389 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:11:05.836399 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:11:05.837985 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ccbc_edw_finance", target "dev" invalid: 'schema' is a required property
+
+
+[0m11:11:05.838563 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:11:05.840592 [debug] [MainThread]: Command `dbt debug` failed at 11:11:05.840592 after 0.58 seconds
+[0m11:11:05.841585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A14844DF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A141ED4DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A141ED5290>]}
+[0m11:11:05.842586 [debug] [MainThread]: Flushing usage events
+[0m11:11:06.126786 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:13:44.500951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC7EA8A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC7E9E190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC8F8B850>]}
+
+
+============================== 11:13:44.505997 | 0afca4e5-096c-44e9-acd5-75c554a58972 ==============================
+[0m11:13:44.505997 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:13:44.505997 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:13:44.530168 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:13:44.531180 [info ] [MainThread]: python version: 3.11.9
+[0m11:13:44.532179 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:13:44.533170 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:13:44.661760 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:13:44.662759 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:13:44.663760 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:13:44.664763 [info ] [MainThread]: Configuration:
+[0m11:13:44.665761 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m11:13:44.666761 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:13:44.668598 [info ] [MainThread]: Required dependencies:
+[0m11:13:44.669751 [debug] [MainThread]: Executing "git --help"
+[0m11:13:44.790741 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:13:44.791739 [debug] [MainThread]: STDERR: "b''"
+[0m11:13:44.792738 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:13:44.793740 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:13:44.794760 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:13:44.795743 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ccbc_edw_finance", target "dev" invalid: 'schema' is a required property
+
+
+[0m11:13:44.796755 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:13:44.798748 [debug] [MainThread]: Command `dbt debug` failed at 11:13:44.797749 after 0.50 seconds
+[0m11:13:44.799741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC29F5110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC29F5290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029BC6B61D90>]}
+[0m11:13:44.799741 [debug] [MainThread]: Flushing usage events
+[0m11:13:45.137229 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:18:10.551294 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE7370DB10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE76FACA10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE76164E10>]}
+
+
+============================== 11:18:10.557323 | eb3962ea-0db9-425b-a7e6-be3a0cfc47c7 ==============================
+[0m11:18:10.557323 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:18:10.558319 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:18:10.584863 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:18:10.586860 [info ] [MainThread]: python version: 3.11.9
+[0m11:18:10.587859 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:18:10.588862 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:18:10.720087 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:18:10.722091 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:18:10.723111 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:18:10.724112 [info ] [MainThread]: Configuration:
+[0m11:18:10.725111 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m11:18:10.725111 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:18:10.726115 [info ] [MainThread]: Required dependencies:
+[0m11:18:10.727114 [debug] [MainThread]: Executing "git --help"
+[0m11:18:10.885871 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:18:10.887871 [debug] [MainThread]: STDERR: "b''"
+[0m11:18:10.888874 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:18:10.889894 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:18:10.890896 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:18:10.891892 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ccbc_edw_finance", target "dev" invalid: 'schema' is a required property
+
+
+[0m11:18:10.892891 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:18:10.893898 [debug] [MainThread]: Command `dbt debug` failed at 11:18:10.893898 after 0.57 seconds
+[0m11:18:10.894892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE7802A790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE76FACAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BE71B25110>]}
+[0m11:18:10.895893 [debug] [MainThread]: Flushing usage events
+[0m11:18:11.201220 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:18:37.981149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D930DFD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D9307F590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D9307FA10>]}
+
+
+============================== 11:18:37.985177 | 6f7ab7dd-4b87-4e65-8a8d-07c3df3a1fa4 ==============================
+[0m11:18:37.985177 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:18:37.986190 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:18:38.010808 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:18:38.012803 [info ] [MainThread]: python version: 3.11.9
+[0m11:18:38.012803 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:18:38.013804 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:18:38.134755 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:18:38.135758 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:18:38.136756 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:18:38.137763 [info ] [MainThread]: Configuration:
+[0m11:18:38.137763 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m11:18:38.139002 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:18:38.140913 [info ] [MainThread]: Required dependencies:
+[0m11:18:38.140913 [debug] [MainThread]: Executing "git --help"
+[0m11:18:38.261647 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:18:38.262647 [debug] [MainThread]: STDERR: "b''"
+[0m11:18:38.263667 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:18:38.264655 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:18:38.265650 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:18:38.265650 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ccbc_edw_finance", target "dev" invalid: 'schema' is a required property
+
+
+[0m11:18:38.266646 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:18:38.268652 [debug] [MainThread]: Command `dbt debug` failed at 11:18:38.268652 after 0.49 seconds
+[0m11:18:38.269652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D93109D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D93109DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019D91FFE810>]}
+[0m11:18:38.269652 [debug] [MainThread]: Flushing usage events
+[0m11:18:38.522364 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:45:04.283024 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF686FC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF680F210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF680F590>]}
+
+
+============================== 11:45:04.288089 | b0d74410-24ca-45ae-8254-818f6d7f3b3e ==============================
+[0m11:45:04.288089 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:45:04.288089 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:45:04.316908 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:45:04.318566 [info ] [MainThread]: python version: 3.11.9
+[0m11:45:04.319700 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:45:04.320697 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:45:04.457668 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:45:04.458674 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:45:04.459673 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:45:04.460671 [info ] [MainThread]: adapter type: sqlserver
+[0m11:45:04.461671 [info ] [MainThread]: adapter version: 1.10.0
+[0m11:45:04.462674 [info ] [MainThread]: Configuration:
+[0m11:45:04.463670 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:45:04.464147 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:45:04.465255 [info ] [MainThread]: Required dependencies:
+[0m11:45:04.466265 [debug] [MainThread]: Executing "git --help"
+[0m11:45:04.594796 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:45:04.595799 [debug] [MainThread]: STDERR: "b''"
+[0m11:45:04.596801 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:45:04.597796 [info ] [MainThread]: Connection:
+[0m11:45:04.598805 [info ] [MainThread]:   server: (localdb)\MSSQLLocalDB
+[0m11:45:04.599796 [info ] [MainThread]:   port: 1433
+[0m11:45:04.600798 [info ] [MainThread]:   database: finance_test
+[0m11:45:04.601800 [info ] [MainThread]:   schema: dbo_mart
+[0m11:45:04.602820 [info ] [MainThread]:   UID: None
+[0m11:45:04.602820 [info ] [MainThread]:   authentication: sql
+[0m11:45:04.603823 [info ] [MainThread]:   retries: 3
+[0m11:45:04.604818 [info ] [MainThread]:   login_timeout: 0
+[0m11:45:04.605819 [info ] [MainThread]:   query_timeout: 0
+[0m11:45:04.606819 [info ] [MainThread]:   trace_flag: False
+[0m11:45:04.606819 [info ] [MainThread]:   encrypt: True
+[0m11:45:04.607823 [info ] [MainThread]:   trust_cert: False
+[0m11:45:04.608819 [info ] [MainThread]: Registered adapter: sqlserver=1.10.0
+[0m11:45:04.997486 [warn ] [MainThread]: [[33mWARNING[0m]: When True, uses SQL Server-native string type mappings: STRING -> VARCHAR(MAX), NCHAR -> NCHAR(1), NVARCHAR -> NVARCHAR(4000). When False (default), preserves legacy mappings: STRING and NVARCHAR -> VARCHAR(8000), NCHAR -> CHAR(1). The new behaviour is intended to become the default in a future release.
+You may opt into the new behavior sooner by setting `flags.dbt_sqlserver_use_native_string_types` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m11:45:04.997486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'b0d74410-24ca-45ae-8254-818f6d7f3b3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF5798790>]}
+[0m11:45:04.999507 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m11:45:04.999507 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m11:45:05.001523 [debug] [MainThread]: On debug: select 1 as id
+[0m11:45:05.002547 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:45:05.002547 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m11:45:05.058611 [debug] [MainThread]: sqlserver adapter: Got a retryable error when attempting to open a sqlserver connection.
+3 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]Encryption not supported on SQL Server. (20) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (20); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m11:45:06.059935 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m11:45:06.070971 [debug] [MainThread]: sqlserver adapter: Got a retryable error when attempting to open a sqlserver connection.
+2 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]Encryption not supported on SQL Server. (20) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (20); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m11:45:07.072580 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m11:45:07.082121 [debug] [MainThread]: sqlserver adapter: Got a retryable error when attempting to open a sqlserver connection.
+1 attempts remaining. Retrying in 1 seconds.
+Error:
+('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]Encryption not supported on SQL Server. (20) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (20); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+[0m11:45:08.084852 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=Yes;TrustServerCertificate=No;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m11:45:08.096038 [debug] [MainThread]: sqlserver adapter: Error running SQL: select 1 as id
+[0m11:45:08.096038 [debug] [MainThread]: sqlserver adapter: Rolling back transaction.
+[0m11:45:08.097038 [debug] [MainThread]: On debug: No close available on handle
+[0m11:45:08.098040 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:45:08.099034 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:45:08.100034 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:45:08.101035 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]Encryption not supported on SQL Server. (20) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection (20); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0)')
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:45:08.102038 [debug] [MainThread]: Command `dbt debug` failed at 11:45:08.102038 after 4.02 seconds
+[0m11:45:08.103057 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:45:08.104056 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF0434E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF578E650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027DF687BB50>]}
+[0m11:45:08.105057 [debug] [MainThread]: Flushing usage events
+[0m11:45:08.429296 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:47:04.724815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9931B8E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B99426DD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9931AE6D0>]}
+
+
+============================== 11:47:04.729854 | fb5e9048-1798-40f7-8554-845db625e361 ==============================
+[0m11:47:04.729854 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:47:04.729854 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:47:04.752014 [info ] [MainThread]: dbt version: 1.11.11
+[0m11:47:04.753009 [info ] [MainThread]: python version: 3.11.9
+[0m11:47:04.754007 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m11:47:04.756010 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m11:47:04.887554 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m11:47:04.889559 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m11:47:04.890560 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m11:47:04.891560 [info ] [MainThread]: adapter type: sqlserver
+[0m11:47:04.891560 [info ] [MainThread]: adapter version: 1.10.0
+[0m11:47:04.892562 [info ] [MainThread]: Configuration:
+[0m11:47:04.893563 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:47:04.894449 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:47:04.895557 [info ] [MainThread]: Required dependencies:
+[0m11:47:04.896555 [debug] [MainThread]: Executing "git --help"
+[0m11:47:05.018094 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:47:05.020335 [debug] [MainThread]: STDERR: "b''"
+[0m11:47:05.020335 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:47:05.021333 [info ] [MainThread]: Connection:
+[0m11:47:05.022337 [info ] [MainThread]:   server: (localdb)\MSSQLLocalDB
+[0m11:47:05.023337 [info ] [MainThread]:   port: 1433
+[0m11:47:05.024330 [info ] [MainThread]:   database: finance_test
+[0m11:47:05.025333 [info ] [MainThread]:   schema: dbo_mart
+[0m11:47:05.026331 [info ] [MainThread]:   UID: None
+[0m11:47:05.027333 [info ] [MainThread]:   authentication: sql
+[0m11:47:05.027655 [info ] [MainThread]:   retries: 3
+[0m11:47:05.028738 [info ] [MainThread]:   login_timeout: 0
+[0m11:47:05.029745 [info ] [MainThread]:   query_timeout: 0
+[0m11:47:05.030737 [info ] [MainThread]:   trace_flag: False
+[0m11:47:05.031746 [info ] [MainThread]:   encrypt: False
+[0m11:47:05.032738 [info ] [MainThread]:   trust_cert: True
+[0m11:47:05.033735 [info ] [MainThread]: Registered adapter: sqlserver=1.10.0
+[0m11:47:05.425840 [warn ] [MainThread]: [[33mWARNING[0m]: When True, uses SQL Server-native string type mappings: STRING -> VARCHAR(MAX), NCHAR -> NCHAR(1), NVARCHAR -> NVARCHAR(4000). When False (default), preserves legacy mappings: STRING and NVARCHAR -> VARCHAR(8000), NCHAR -> CHAR(1). The new behaviour is intended to become the default in a future release.
+You may opt into the new behavior sooner by setting `flags.dbt_sqlserver_use_native_string_types` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m11:47:05.426857 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'fb5e9048-1798-40f7-8554-845db625e361', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9931B8790>]}
+[0m11:47:05.426857 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m11:47:05.428873 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m11:47:05.428873 [debug] [MainThread]: On debug: select 1 as id
+[0m11:47:05.430886 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:47:05.431898 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m11:47:05.530468 [debug] [MainThread]: sqlserver adapter: Connected to db: finance_test
+[0m11:47:05.533464 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:47:05.535472 [debug] [MainThread]: On debug: Close
+[0m11:47:05.536469 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:47:05.537469 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:47:05.537469 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m11:47:05.539470 [debug] [MainThread]: Command `dbt debug` failed at 11:47:05.539470 after 1.03 seconds
+[0m11:47:05.540470 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:47:05.540470 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9942B4450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B99426DE50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B994293F90>]}
+[0m11:47:05.541471 [debug] [MainThread]: Flushing usage events
+[0m11:47:05.856989 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:58:43.113424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E1469608D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14A0FCA10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E146962450>]}
+
+
+============================== 13:58:43.118485 | 740927db-02aa-4677-b976-924757d2ff99 ==============================
+[0m13:58:43.118485 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:58:43.120505 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:58:43.144927 [info ] [MainThread]: dbt version: 1.11.11
+[0m13:58:43.148538 [info ] [MainThread]: python version: 3.11.9
+[0m13:58:43.149542 [info ] [MainThread]: python path: C:\Users\atailormohammed\AppData\Local\Programs\Python\Python311\python.exe
+[0m13:58:43.150542 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m13:58:44.262203 [info ] [MainThread]: Using profiles dir at C:\Users\atailormohammed\.dbt
+[0m13:58:44.263222 [info ] [MainThread]: Using profiles.yml file at C:\Users\atailormohammed\.dbt\profiles.yml
+[0m13:58:44.263222 [info ] [MainThread]: Using dbt_project.yml file at C:\GitHub\ccbc-edw-finance\dbt_project.yml
+[0m13:58:44.265246 [info ] [MainThread]: adapter type: sqlserver
+[0m13:58:44.265246 [info ] [MainThread]: adapter version: 1.10.0
+[0m13:58:44.265246 [info ] [MainThread]: Configuration:
+[0m13:58:44.267267 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:58:44.269307 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:58:44.269711 [info ] [MainThread]: Required dependencies:
+[0m13:58:44.270738 [debug] [MainThread]: Executing "git --help"
+[0m13:58:44.403350 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:58:44.404357 [debug] [MainThread]: STDERR: "b''"
+[0m13:58:44.405352 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:58:44.406352 [info ] [MainThread]: Connection:
+[0m13:58:44.407353 [info ] [MainThread]:   server: (localdb)\MSSQLLocalDB
+[0m13:58:44.408350 [info ] [MainThread]:   port: 1433
+[0m13:58:44.409351 [info ] [MainThread]:   database: finance_test
+[0m13:58:44.409351 [info ] [MainThread]:   schema: dbo_mart
+[0m13:58:44.411569 [info ] [MainThread]:   UID: None
+[0m13:58:44.412609 [info ] [MainThread]:   authentication: sql
+[0m13:58:44.413592 [info ] [MainThread]:   retries: 3
+[0m13:58:44.414598 [info ] [MainThread]:   login_timeout: 0
+[0m13:58:44.414598 [info ] [MainThread]:   query_timeout: 0
+[0m13:58:44.415598 [info ] [MainThread]:   trace_flag: False
+[0m13:58:44.416596 [info ] [MainThread]:   encrypt: False
+[0m13:58:44.417596 [info ] [MainThread]:   trust_cert: True
+[0m13:58:44.419598 [info ] [MainThread]: Registered adapter: sqlserver=1.10.0
+[0m13:58:44.882005 [warn ] [MainThread]: [[33mWARNING[0m]: When True, uses SQL Server-native string type mappings: STRING -> VARCHAR(MAX), NCHAR -> NCHAR(1), NVARCHAR -> NVARCHAR(4000). When False (default), preserves legacy mappings: STRING and NVARCHAR -> VARCHAR(8000), NCHAR -> CHAR(1). The new behaviour is intended to become the default in a future release.
+You may opt into the new behavior sooner by setting `flags.dbt_sqlserver_use_native_string_types` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m13:58:44.882005 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': '740927db-02aa-4677-b976-924757d2ff99', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14B1D8A50>]}
+[0m13:58:44.884022 [debug] [MainThread]: Acquiring new sqlserver connection 'debug'
+[0m13:58:44.885040 [debug] [MainThread]: Using sqlserver connection "debug"
+[0m13:58:44.885040 [debug] [MainThread]: On debug: select 1 as id
+[0m13:58:44.885040 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:58:44.887061 [debug] [MainThread]: sqlserver adapter: Using connection string: DRIVER={ODBC Driver 17 for SQL Server};SERVER=(localdb)\MSSQLLocalDB;Database=finance_test;Pooling=true;SQL_ATTR_TRACE=SQL_OPT_TRACE_OFF;trusted_connection=Yes;encrypt=No;TrustServerCertificate=Yes;APP=dbt-sqlserver/1.10.0;ConnectRetryCount=3;ConnectRetryInterval=10
+[0m13:58:46.926544 [debug] [MainThread]: sqlserver adapter: Connected to db: finance_test
+[0m13:58:46.928559 [debug] [MainThread]: SQL status: OK in 2.000 seconds
+[0m13:58:46.928559 [debug] [MainThread]: On debug: Close
+[0m13:58:46.930573 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:58:46.931586 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:58:46.931586 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\GitHub\ccbc-edw-finance\dbt_project.yml> not found
+
+[0m13:58:46.933607 [debug] [MainThread]: Command `dbt debug` failed at 13:58:46.933607 after 4.02 seconds
+[0m13:58:46.935627 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:58:46.935627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14B178FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14B29B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E144DA5490>]}
+[0m13:58:46.936645 [debug] [MainThread]: Flushing usage events
+[0m13:58:47.339487 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:53:06.297780 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019384AECFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019385B6C850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193812B2250>]}
+
+
+============================== 08:53:06.302787 | ba232950-8c55-4c08-af03-fb6c878b2377 ==============================
+[0m08:53:06.302787 [info ] [MainThread]: Running with dbt=1.11.11
+[0m08:53:06.304780 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m08:53:06.305780 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\GitHub\ccbc-edw-finance\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m08:53:06.306782 [debug] [MainThread]: Command `dbt run` failed at 08:53:06.306782 after 0.22 seconds
+[0m08:53:06.308299 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019385B749D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019384ADE490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019384AE92D0>]}
+[0m08:53:06.309324 [debug] [MainThread]: Flushing usage events
+[0m08:53:06.640765 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:01:12.444148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A264E6F290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A264F15BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A264E6F910>]}
+
+
+============================== 09:01:12.449203 | 5480aec1-fe85-4052-996e-520c7b58753e ==============================
+[0m09:01:12.449203 [info ] [MainThread]: Running with dbt=1.11.11
+[0m09:01:12.451234 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m09:01:12.451234 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\GitHub\ccbc-edw-finance\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:01:12.453253 [debug] [MainThread]: Command `dbt run` failed at 09:01:12.453253 after 0.21 seconds
+[0m09:01:12.454273 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A264E7A0D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A263DD1F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A264E6FAD0>]}
+[0m09:01:12.454273 [debug] [MainThread]: Flushing usage events
+[0m09:01:12.837302 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:57:08.253886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608A530B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608A532610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608DBBC850>]}
+
+
+============================== 17:57:08.261885 | b6431f09-65af-4e28-87d0-177db2cf8dfd ==============================
+[0m17:57:08.261885 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:57:08.263892 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atailormohammed\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:57:08.264888 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\GitHub\ccbc-edw-finance\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:57:08.265891 [debug] [MainThread]: Command `dbt run` failed at 17:57:08.265891 after 0.20 seconds
+[0m17:57:08.266908 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608EEAFBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608EDE2D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002608DD5E650>]}
+[0m17:57:08.267890 [debug] [MainThread]: Flushing usage events
+[0m17:57:08.655089 [debug] [MainThread]: An error was encountered while trying to flush usage events

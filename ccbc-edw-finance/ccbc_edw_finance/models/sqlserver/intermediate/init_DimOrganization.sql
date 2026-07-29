@@ -1,0 +1,22 @@
+select
+
+{{ generate_surrogate_key([
+        'FTVORGN_COAS_CODE',
+        'FTVORGN_ORGN_CODE',
+        'FTVORGN_EFF_DATE'
+    ]) }} as ORGANIZATION_KEY,
+
+FTVORGN_COAS_CODE,
+FTVORGN_EFF_DATE,
+FTVORGN_FMGR_CODE_PIDM,
+FTVORGN_NCHG_DATE,
+FTVORGN_ORGN_CODE,
+FTVORGN_ORGN_CODE_PRED,
+FTVORGN_STATUS_IND,
+FTVORGN_TERM_DATE,
+FTVORGN_TITLE
+
+
+
+
+from {{ ref('stg_finances_Organization') }} as dim_organization

@@ -1,0 +1,55 @@
+{{ config(
+    materialized='view'
+) }}
+
+select
+
+    FPBPOHD_CODE,
+
+    FPBPOHD_PO_DATE,
+
+    FPBPOHD_VEND_PIDM,
+
+    FPBPOHD_APPR_IND,
+    FPBPOHD_CLOSED_IND,
+    FPBPOHD_CANCEL_IND,
+    FPBPOHD_COMPLETE_IND,
+
+    FPRPODT_ITEM,
+
+    FPRPODT_COMM_CODE,
+    FPRPODT_COMM_DESC,
+
+    FPRPODT_QTY,
+
+    FPRPODT_UNIT_PRICE,
+
+    FPRPODA_AMT as PO_AMOUNT,
+
+    FPRPODT_LIQ_AMT as LIQUIDATED_AMOUNT,
+
+    FPRPODT_BO_REMAIN_BAL as REMAINING_AMOUNT,
+
+    FPRPODA_SEQ_NUM,
+
+    FPRPODA_AMT,
+
+    FPRPODA_ENCB_ADJT_AMT,
+
+    FPRPODA_COAS_CODE,
+
+    FPRPODA_FUND_CODE,
+    FPRPODA_ORGN_CODE,
+    FPRPODA_ACCT_CODE,
+    FPRPODA_PROG_CODE,
+    FPRPODA_ACTV_CODE,
+    FPRPODA_LOCN_CODE,
+    FPRPODA_PROJ_CODE,
+
+    datediff(
+        day,
+        cast(FPBPOHD_PO_DATE as date),
+        cast(getdate() as date)
+    ) as DAYS_OPEN
+
+from {{ ref('stg_finance_PurchaseOrder') }}

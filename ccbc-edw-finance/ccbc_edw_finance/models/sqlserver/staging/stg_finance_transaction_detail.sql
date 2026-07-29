@@ -1,0 +1,27 @@
+{{ config(
+    materialized='view'
+) }}
+
+select
+
+    FGBTRND_DOC_CODE,
+    FGBTRND_ACTIVITY_DATE,
+    FGBTRND_FSYR_CODE,
+    FGBTRND_POSTING_PERIOD,
+
+    FGBTRND_FUND_CODE,
+    FGBTRND_ORGN_CODE,
+    FGBTRND_ACCT_CODE,
+    FGBTRND_PROG_CODE,
+    FGBTRND_ACTV_CODE,
+    FGBTRND_LOCN_CODE,
+    FGBTRND_COAS_CODE,
+
+    FGBTRND_TRANS_AMT,
+
+    FGBTRND_DR_CR_IND,
+    FGBTRND_PROC_CODE,
+
+    FGBTRND_ENCD_NUM
+
+from {{ source('finance_fims','fgbtrnd') }}

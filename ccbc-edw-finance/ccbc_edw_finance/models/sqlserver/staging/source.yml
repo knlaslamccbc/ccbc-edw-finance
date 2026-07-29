@@ -1,0 +1,154 @@
+version: 2
+
+sources:
+
+  # ---------------------------
+  # FIMSMGR (Finance Core)
+  # ---------------------------
+  - name: finance_fims
+    database: WAREHOUSEDB
+    schema: FIMSMGR
+
+    tables:
+      - name: ftvatyp
+        identifier: FTVATYP
+
+      - name: ftvacct
+        identifier: FTVACCT
+
+      - name: ftvcoas
+        identifier: FTVCOAS
+
+      - name: ftvfmgr
+        identifier: FTVFMGR
+
+      - name: ftvftyp
+        identifier: FTVFTYP
+
+      - name: ftvfund
+        identifier: FTVFUND
+
+      - name: ftvobph
+        identifier: FTVOBPH
+
+      - name: ftvobud
+        identifier: FTVOBUD
+
+      - name: ftvorgn
+        identifier: FTVORGN
+
+      - name: ftvprog
+        identifier: FTVPROG
+
+     
+      - name: fab1099
+        identifier: FAB1099
+
+      - name: fbbblin
+        identifier: FBBBLIN
+
+      - name: fgbgenl
+        identifier: FGBGENL
+
+      - name: fgbopal
+        identifier: FGBOPAL
+        
+      - name: ftvlocn
+        identifier: FTVLOCN
+
+      - name: fgbtrnd
+        identifier: FGBTRND
+
+      - name: ftmvend
+        identifier: FTMVEND
+
+      - name: fpbpohd
+        identifier: FPBPOHD
+
+      - name: fobpopa
+        identifier: FOBPOPA
+
+      - name: fprpoda
+        identifier: FPRPODA
+
+      - name: fprpodt
+        identifier: FPRPODT
+
+      - name: ftvvend
+        identifier: FTVVEND
+      
+
+  # ---------------------------
+  # BANINST1 (Balance + Grants)
+  # ---------------------------
+  - name: finance_baninst1
+    database: WAREHOUSEDB
+    schema: BANINST1
+
+    tables:
+      - name: af_periodic_balance_sheet
+        identifier: AF_PERIODIC_BALANCE_SHEET
+
+      - name: af_yearly_balance_sheet
+        identifier: AF_YEARLY_BALANCE_SHEET
+
+      - name: xf_grant_incep_date
+        identifier: XF_GRANT_INCEP_DATE
+
+
+  # ---------------------------
+  # PAYROLL
+  # ---------------------------
+  - name: payroll
+    database: WAREHOUSEDB
+    schema: PAYROLL
+
+    tables:
+      - name: pdrdedn
+        identifier: PDRDEDN
+
+      - name: perdtot
+        identifier: PERDTOT
+
+      - name: phrdedn
+        identifier: PHRDEDN
+
+      - name: phrearn
+        identifier: PHREARN
+
+      - name: ptrcaln
+        identifier: PTRCALN
+        
+      - name: nbrjobs
+        identifier: NBRJOBS
+
+  # ---------------------------
+  # SATURN
+  # ---------------------------
+  - name: SATURN
+    database: WAREHOUSEDB
+    schema: SATURN
+
+    tables:
+      - name: spriden
+        identifier: SPRIDEN
+
+
+  # ---------------------------
+  - name: GENERAL
+    database: WAREHOUSEDB
+    schema: GENERAL
+
+    tables:
+      - name: goremal
+        identifier: GOREMAL
+
+
+  # ---------------------------
+  - name: POSNCTL
+    database: WAREHOUSEDB
+    schema: POSNCTL
+
+    tables:
+      - name: nbrjobs
+        identifier: NBRJOBS

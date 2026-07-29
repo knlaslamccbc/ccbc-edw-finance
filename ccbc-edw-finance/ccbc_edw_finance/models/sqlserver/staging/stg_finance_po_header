@@ -1,0 +1,11 @@
+{{ config(
+    materialized='view'
+) }}
+
+select
+
+    FPBPOHD_CODE,
+    FPBPOHD_VEND_PIDM,
+    FPBPOHD_PO_DATE
+
+from {{ source('finance_fims','fpbpohd') }}
